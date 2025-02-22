@@ -1,0 +1,17 @@
+package arrays;
+
+public class SortingElementsArray {
+
+	public static void main(String[] args) {
+		
+		int a[] = {100,600,200,500,400};
+		
+		System.out.println("Before sorting: ");
+		for(int value:a)
+		{
+			System.out.println(value);
+		}
+
+	}
+
+}
