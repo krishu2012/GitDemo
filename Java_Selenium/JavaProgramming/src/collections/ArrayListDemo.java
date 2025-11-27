@@ -25,6 +25,9 @@ public class ArrayListDemo {
 		myList.add(null);
 		myList.add("Krishna1");
 		myList.add("Krishna2");
+		myList.add("Krishna3");
+		myList.add("Krishna4");
+		myList.add("Krishna5");
 		
 		//Size of an arraylist;
 		System.out.println("Size of an arrayList: "+myList.size());//8
